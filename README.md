@@ -81,6 +81,12 @@ cd ~/Developer/WebScrapper/frontend
 npm install
 ```
 
+## One-click macOS launcher
+
+After the backend virtual environment and frontend dependencies are installed, double-click `start_webscraper.command` in the project root. It starts services on localhost, opens the dashboard at `http://127.0.0.1:5173`, and leaves the launcher terminal open for status messages.
+
+If port 8000 or 5173 is already in use, the launcher leaves the existing process untouched and continues. Press `Ctrl+C` in the launcher terminal to stop only the servers started by that launcher. The backend is bound to `127.0.0.1` and is not exposed to the public network.
+
 ## Run the application
 
 Start the backend:
