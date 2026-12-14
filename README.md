@@ -14,17 +14,6 @@ The project is intentionally small: there is no database, authentication system,
 - URL validation, redirect validation, response timeouts, response-size limits, and browser request filtering.
 - Local-fixture pytest coverage for the backend.
 
-## Screenshots
-
-Screenshots are not included in this repository yet.
-
-Suggested release assets:
-
-```text
-docs/screenshots/dashboard.png
-docs/screenshots/results.png
-```
-
 ## Technology stack
 
 - Frontend: React, TypeScript, Vite, Tailwind CSS, Lucide React.
